@@ -1,0 +1,10 @@
+.main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.section {
+    min-width: 45vw;
+    max-width: 45vw;
+}
